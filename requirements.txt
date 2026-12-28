@@ -1,0 +1,5 @@
+Flask>=3.0,<4
+PyMuPDF>=1.24,<2
+pypdf>=5,<7
+Pillow>=11,<13
+gunicorn>=22,<24
