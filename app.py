@@ -424,7 +424,7 @@ def security_headers(response):
 def rate_limited(e):return jsonify(error='Too many requests. Please try again later.'),429
 @app.get('/googleb486be860b3007e8.html')
 def google_verification():
-    return app.send_static_file('googleb486be860b3007e8.html')
+    return send_file('googleb486be860b3007e8.html', mimetype='text/html')
 @app.get('/')
 def home():return render_template_string(HTML)
 @app.post('/api/<action>')
